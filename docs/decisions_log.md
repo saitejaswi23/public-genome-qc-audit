@@ -8,3 +8,5 @@
 - Rule: at least 50 usable assemblies for core QC. Reason: enough for basic statistics and a QC audit; fewer would make percentages unreliable.
 - Rule: at least 70% of records must have a stated collection country. Reason: below this, a regional (India/South Asia) analysis is not reliable.
 - ML rule: train a model only if usable assemblies reach 100 or more. Otherwise do a statistical analysis instead.
+- 2026-11-30: Pathogen Detection CSV for B. pseudomallei: 8,221 isolates, 3,662 with assembly, 80.2% with location. South Asia 159 isolates / 64 assemblies; India 122 / 49. Provisional pass on audit rule, but 64 is not yet deduplicated.
+- 2026-11-30: Data is dominated by Thailand and Australia. ML only on the full set (3,662 assemblies), not South Asia alone (64 < 100).
