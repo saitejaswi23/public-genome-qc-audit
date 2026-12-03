@@ -18,3 +18,5 @@
 2026-12-03: Limitation: South Asia groups are small, so only India vs rest of South Asia can be compared. 95 South Asia isolates have no assembly, to be checked for raw reads.
 2026-12-03: SRA check: all 95 South Asia isolates without an assembly have at least 1 SRA record (10 have 2). Platform and read type not yet checked, so usability is still unknown.
 2026-12-03: RunInfo for the 95 no-assembly South Asia isolates: 105 runs, 95 BioSamples. 95 Illumina paired-end, 10 Nanopore single (extra runs), 104 WGS, 1 WGA. 37.8 GB total. Raw-read route is feasible: up to 64 + 95 = 159 South Asia isolates.
+2026-12-03: Illumina-only reads: 35.3 GB, mixed platforms (NextSeq 500 x51, NovaSeq 6000 x16, MiSeq x11, iSeq x8, NovaSeq X x4, HiSeq 2500 x3, unspecified x2). Disk free: 934 GB. Nanopore runs ignored (all 10 samples also have Illumina). Run SRR8953458 (SAMN11494160) is WGA, flag in QC.
+2026-12-03: FINAL SCOPE: B. pseudomallei. South Asia focus set = 64 assemblies + 95 read-based isolates (159). ML/statistics on the full assembly set, South Asia as the highlighted group. Split ML by platform/project to avoid leakage.
