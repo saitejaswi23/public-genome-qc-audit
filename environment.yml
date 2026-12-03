@@ -1,0 +1,11 @@
+name: genomeqc
+channels:
+  - defaults
+dependencies:
+  - fastp
+  - python=3.11
+  - multiqc
+  - sra-tools
+  - fastqc
+  - pandas
+prefix: /home/gsait/miniconda3/envs/genomeqc
