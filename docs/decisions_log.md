@@ -10,3 +10,7 @@
 - ML rule: train a model only if usable assemblies reach 100 or more. Otherwise do a statistical analysis instead.
 - 2026-11-30: Pathogen Detection CSV for B. pseudomallei: 8,221 isolates, 3,662 with assembly, 80.2% with location. South Asia 159 isolates / 64 assemblies; India 122 / 49. Provisional pass on audit rule, but 64 is not yet deduplicated.
 - 2026-11-30: Data is dominated by Thailand and Australia. ML only on the full set (3,662 assemblies), not South Asia alone (64 < 100).
+
+2026-12-03: E. anophelis counted: 1124 isolates, 984 assemblies, South Asia 34 (33 with assembly).
+2026-12-03: By my own rule (50 South Asia assemblies), E. anophelis is below the rule, B. pseudomallei meets it (64, provisional, not yet deduplicated).
+2026-12-03: Decision: B. pseudomallei is the main organism. Full set is the audit/ML base, South Asia is the focus group. E. anophelis is an optional second dataset later.
