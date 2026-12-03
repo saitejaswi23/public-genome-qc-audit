@@ -16,3 +16,4 @@
 2026-12-03: Decision: B. pseudomallei is the main organism. Full set is the audit/ML base, South Asia is the focus group. E. anophelis is an optional second dataset later.
 2026-12-03: Deduplication done on B. pseudomallei South Asia set: 64 assemblies, 64 unique BioSamples, 0 duplicates. Usable = 64 (India 49, Sri Lanka 9, Pakistan 3, Bangladesh 3). Audit rule (50) is met.
 2026-12-03: Limitation: South Asia groups are small, so only India vs rest of South Asia can be compared. 95 South Asia isolates have no assembly, to be checked for raw reads.
+2026-12-03: SRA check: all 95 South Asia isolates without an assembly have at least 1 SRA record (10 have 2). Platform and read type not yet checked, so usability is still unknown.
