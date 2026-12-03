@@ -14,3 +14,5 @@
 2026-12-03: E. anophelis counted: 1124 isolates, 984 assemblies, South Asia 34 (33 with assembly).
 2026-12-03: By my own rule (50 South Asia assemblies), E. anophelis is below the rule, B. pseudomallei meets it (64, provisional, not yet deduplicated).
 2026-12-03: Decision: B. pseudomallei is the main organism. Full set is the audit/ML base, South Asia is the focus group. E. anophelis is an optional second dataset later.
+2026-12-03: Deduplication done on B. pseudomallei South Asia set: 64 assemblies, 64 unique BioSamples, 0 duplicates. Usable = 64 (India 49, Sri Lanka 9, Pakistan 3, Bangladesh 3). Audit rule (50) is met.
+2026-12-03: Limitation: South Asia groups are small, so only India vs rest of South Asia can be compared. 95 South Asia isolates have no assembly, to be checked for raw reads.
