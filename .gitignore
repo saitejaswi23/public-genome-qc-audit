@@ -1,2 +1,8 @@
 data/
 results/genomeqc.db
+results/*quast*/basic_stats/
+results/*quast*/icarus*
+results/*quast*/*.tex
+results/*quast*/*.pdf
+results/*quast*/*.html
+results/*quast*/quast.log
