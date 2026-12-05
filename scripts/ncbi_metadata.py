@@ -17,6 +17,8 @@ for line in open(sys.argv[1]):
         "assembly_level": ai.get("assembly_level"),
         "sequencing_tech": ai.get("sequencing_tech"),
         "assembly_method": ai.get("assembly_method"),
+        "bioproject": ai.get("bioproject_accession"),
+        "submitter": ai.get("submitter"),
         "ncbi_checkm_completeness": ck.get("completeness"),
         "ncbi_checkm_contamination": ck.get("contamination"),
         "ani_status": ani.get("taxonomy_check_status"),
