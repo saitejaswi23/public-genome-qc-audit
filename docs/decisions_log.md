@@ -22,3 +22,4 @@
 2026-12-03: FINAL SCOPE: B. pseudomallei. South Asia focus set = 64 assemblies + 95 read-based isolates (159). ML/statistics on the full assembly set, South Asia as the highlighted group. Split ML by platform/project to avoid leakage.
 2026-12-05: Pilot run ERR9146399 (SAMEA13321374, 2x100 bp): fastp passed 98.0% of read pairs, Q30 93.6% -> 94.5%, adapters 0.2%, duplication 0.26%, ~41x rough coverage, 7 s. QC step is cheap; download speed (~0.4 MB/s) is the bottleneck.
 2026-12-05: Pilot assembly ERR9146399 (SPAdes --isolate): 7,254,571 bp, GC 67.98%, 220 contigs >=500 bp, N50 61,161, largest 218,481, 0 N's. SPAdes 1m34s with 7 GB limit. Size/GC fit B. pseudomallei; taxonomy and contamination check (skani, CheckM2) still to do.
+2026-12-05: Downloaded 64 South Asia assemblies with NCBI datasets CLI (4 batches of 16 after one invalid-zip error on the single big download). QUAST run on all 64 (min contig 500): results/quast_64.
