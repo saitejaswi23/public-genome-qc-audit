@@ -18,6 +18,8 @@ u = u[keep]
 u.columns = [snake(c) for c in u.columns]
 
 df = a.merge(u, on="accession", how="left")
+c = pd.read_csv("results/checkm2_vs_ncbi.csv").drop(columns=["ncbi_checkm_completeness", "ncbi_checkm_contamination"])
+df = df.merge(c, on="accession", how="left")
 con = sqlite3.connect("results/genomeqc.db")
 df.to_sql("assemblies", con, if_exists="replace", index=False)
 
