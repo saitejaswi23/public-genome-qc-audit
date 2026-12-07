@@ -42,6 +42,7 @@ I also tested the raw-read route on one sample (ERR9146399): fastp kept 98.0% of
 - Re-assembling a Kotelawala sample from its raw reads to test finding 5.
 
 ## Reproduce
+```
 conda env create -f environment.yml
 python3 scripts/count_isolates.py data/isolates.csv # data/isolates.csv: Pathogen Detection CSV download
 python3 scripts/dedup_south_asia.py data/isolates.csv
@@ -55,4 +56,6 @@ python3 scripts/compare_checkm.py
 python3 scripts/build_db.py
 python3 scripts/run_queries.py
 streamlit run app/dashboard.py
+```
+
 The full decision history is in `docs/decisions_log.md`.
